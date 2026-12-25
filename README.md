@@ -77,3 +77,7 @@ To uninstall, run `make stop`, then delete `~/Library/Application Support/SideSl
 Built and tested on macOS 27 with a MacBook Air's built-in trackpad. The code also looks for external Magic Trackpads, but that is untested.
 
 macOS has no public API for raw trackpad touches or display brightness, so SideSlide uses two private Apple frameworks, `MultitouchSupport` and `DisplayServices`. A macOS update could break it, and it can't be distributed on the Mac App Store.
+
+## License
+
+[MIT](LICENSE)
